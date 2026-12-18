@@ -4,7 +4,7 @@ import { supabase } from "@/lib/supabase";
 import Composer from "@/components/Composer";
 import PostCard, { type Post } from "@/components/PostCard";
 
-export const SELECT = "id,author_id,content,media_url,media_type,created_at,profiles!author_id(username,avatar_url),likes(user_id),comments(count)";
+const SELECT = "id,author_id,content,media_url,media_type,created_at,profiles!author_id(username,avatar_url),likes(user_id),comments(count)";
 
 export default function Feed() {
   const [me, setMe] = useState<string | null>(null);
